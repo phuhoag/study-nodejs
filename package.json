@@ -1,0 +1,30 @@
+{
+  "name": "study-nodejs",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon --inspect  index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/phuhoag/study-nodejs.git"
+  },
+  "keywords": [
+    "nodejs",
+    "study-nodejs"
+  ],
+  "author": "phudev",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/phuhoag/study-nodejs/issues"
+  },
+  "homepage": "https://github.com/phuhoag/study-nodejs#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
